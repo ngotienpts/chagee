@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- favicon -->
+        <link rel="shortcut icon" href="./images/favicon.ico">
+        <!-- end favicon -->
+        <title>chagee-vnexpress</title>
+        <!-- font -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- end font -->
+        <!-- <link rel="stylesheet" href="./lib/swiper/swiper-bundle.min.css" /> -->
+        <link rel="stylesheet" href="./css/style.css" />
+        <script src="./lib/jquery/jquery-3.7.1.min.js"></script>
+    </head>
+
+    <body>
+        
+        <!-- header -->
+        <header id="header" class="header relative z-50 shadow js__stickyHeader">
+            <!-- pc -->
+            <div class="d-3xl-block d-xl-none">
+                <div class="header-desk relative z-20">
+                    
+                    <!-- top -->
+                    <div class="header-top w-wrapper bg-white">
+                        <div class="header-top__container w-1140 d-3xl-flex items-center justify-between py-12">
+                            <!-- left -->
+                            <div class="header-top__left">
+                                <div class="left-list d-3xl-flex items-center">
+                                    <span class="left-item fs-12 text-gray-66 tracking-2 font-mono">16°30′N 111°30′E</span>
+                                    <span class="left-item fs-12 text-gray-66 tracking-2 font-mono">Paracel Islands</span>
+                                    <span class="left-item fs-12 text-gray-66 tracking-2 font-mono">Việt Nam</span>
+                                </div>
+                            </div>
+                            <!-- end left -->
+                            <!-- right -->
+                            <div class="header-top__right">
+                                <ul class="right-list d-3xl-flex items-center gap-10">
+                                    <li class="right-item"><a href="#" class="right-link fs-12 text-gray-66 fw-500">Tin mới nhất</a></li>
+                                    <li class="right-item"><a href="#" class="right-link fs-12 text-gray-66 fw-500">Pháp lý</a></li>
+                                    <li class="right-item">
+                                        <a href="#" class="right-link fs-12 text-gray-66 fw-500 d-3xl-flex items-center">
+                                            <div class="link-icon flex-0 mr-4 icon-12"><img src="./images/svg/flag-gray.svg" alt=""></div>
+                                            <span class="link-text">Báo cáo vi phạm</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- end right -->
+                        </div>
+                    </div>
+                    <!-- end top -->
+
+                    <!-- center -->
+                    <div class="header-center w-wrapper bg-white">
+                        <div class="header-center__container w-1140 d-3xl-flex py-20 items-center justify-center">
+                            <a href="#" class="logo">
+                                <img src="./images/logo.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <!-- end center -->
+
+                    <!-- header bot -->
+                    <div class="header-bot w-wrapper bg-white border-t-bd">
+                        <div class="header-bot__container w-1140 d-3xl-flex items-center w-full">
+                            <!-- menu -->
+                            <div class="menu d-3xl-flex items-center justify-between w-full">
+                                <!-- item -->
+                                <div class="menu-item relative active">
+                                    <!-- heading -->
+                                    <div class="menu-heading d-3xl-flex items-center">
+                                        <a href="#" class="menu-heading__text flex-1 fs-16 fw-600 text-gray-ab d-3xl-flex items-center justify-center py-10 px-6">Danh sách đen</a>
+                                    </div>
+                                    <!-- end heading -->
+
+                                    <!-- container -->
+                                    <div class="menu-container absolute scroll">
+                                        <ul class="menu-block__dropdown">
+                                            <!-- item -->
+                                            <li class="dropdown-item js__dropdownItem">
+                                                <a href="#" class="dropdown-link flex-1 fs-15">Giới thiệu về tổ chức</a>
+                                            </li>
+                                            <!-- end item -->
+                                            <!-- item -->
+                                            <li class="dropdown-item js__dropdownItem">
+                                                <a href="#" class="dropdown-link flex-1 fs-15">Cơ cấu tổ chức và Ban Chấp hành</a>
+                                            </li>
+                                            <!-- end item -->
+                                           
+                                        </ul>
+                                    </div>
+                                    <!-- end container -->
+                                </div>
+                                <!-- end item -->
+                                <!-- item -->
+                                <div class="menu-item relative">
+                                    <!-- heading -->
+                                    <div class="menu-heading d-3xl-flex items-center">
+                                        <a href="#" class="menu-heading__text flex-1 fs-16 fw-600 text-gray-ab d-3xl-flex items-center justify-center py-10 px-6">Cơ sở pháp lý</a>
+                                    </div>
+                                    <!-- end heading -->
+                                </div>
+                                <!-- end item -->
+                                <!-- item -->
+                                <div class="menu-item relative">
+                                    <!-- heading -->
+                                    <div class="menu-heading d-3xl-flex items-center">
+                                        <a href="#" class="menu-heading__text flex-1 fs-16 fw-600 text-gray-ab d-3xl-flex items-center justify-center py-10 px-6">Hướng dẫn</a>
+                                    </div>
+                                    <!-- end heading -->
+                                </div>
+                                <!-- end item -->
+                                <!-- item -->
+                                <div class="menu-item relative">
+                                    <!-- heading -->
+                                    <div class="menu-heading d-3xl-flex items-center">
+                                        <a href="#" class="menu-heading__text flex-1 fs-16 fw-600 text-gray-ab d-3xl-flex items-center justify-center py-10 px-6">Tin tức</a>
+                                    </div>
+                                    <!-- end heading -->
+                                </div>
+                                <!-- end item -->
+                                <!-- item -->
+                                <div class="menu-item relative">
+                                    <!-- heading -->
+                                    <div class="menu-heading d-3xl-flex items-center">
+                                        <a href="#" class="menu-heading__text flex-1 fs-16 fw-600 text-gray-ab d-3xl-flex items-center justify-center py-10 px-6">Về trang web</a>
+                                    </div>
+                                    <!-- end heading -->
+                                </div>
+                                <!-- end item -->
+                                <!-- item -->
+                                <div class="menu-item relative">
+                                    <!-- heading -->
+                                    <div class="menu-heading d-3xl-flex items-center">
+                                        <a href="#" class="menu-heading__text flex-1 fs-16 fw-600 text-gray-ab d-3xl-flex items-center justify-center py-10 px-6">
+                                            <div class="icon-12 flex-0 mr-4">
+                                                <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 24 24" width="512" height="512"><path d="M23.903,0H3C1.346,0,0,1.346,0,3V24H2V15H23.903l-5.651-7.5L23.903,0Z" fill="currentColor"/></svg>
+                                            </div>
+                                            <span>Báo cáo</span>
+                                        </a>
+                                    </div>
+                                    <!-- end heading -->
+                                </div>
+                                <!-- end item -->
+                                
+                            </div>
+                            <!-- end menu -->
+                        </div>
+                    </div>
+                    <!-- end header bot -->
+                </div>
+            </div>
+            <!-- end pc -->
+             
+            <!-- mb -->
+            <div class="d-3xl-none d-xl-block">    
+                <div class="header-mb w-wrapper relative z-10 bg-white">
+                    <!-- top -->
+                    <div class="header-mb-top py-4">
+                        <div class="header-mb-top__container w-1140 d-3xl-flex items-center">
+                            <!-- left -->
+                            <div class="header-mb-top__left flex-0">
+                                <a href="#" class="logo-mb">
+                                    <img src="./images/logo.png" alt="" class="logo-img">
+                                </a>
+                            </div>
+                            <!-- end left -->
+                            
+                            <!-- right -->
+                            <div class="header-mb-top__right flex-1 d-3xl-flex items-center justify-end">
+                                
+                                <div class="bar-mb">
+                                    <div class="icon-bar js__clickShowMenuMb p-6">
+                                        <img src="./images/svg/bar-ab.svg" alt="" loading="lazy">
+                                    </div>
+                                    <div class="sub-menu-mb js__subMenuMb">
+                                        <div class="sub-menu-mb__close js__closeSubMenuMb d-3xl-flex items-center">
+                                            <img src="./images/svg/close-fa.svg" alt="" loading="lazy">
+                                        </div>
+
+                                        <div class="sub-menu-mb__container px-15 pb-30 pt-10 scroll">
+                                            <ul class="sub-menu-mb__list js__subMenuMbContainer">
+                                                
+                                                <!-- item -->
+                                                <li class="sub-menu-mb__item js__subMenuMbItem">
+                                                    <!-- heading -->
+                                                    <div class="sub-menu-mb__heading d-3xl-flex items-center justify-between js__showSubMenuMbItem">
+                                                        <div class="link flex-1 fs-16 fw-600">
+                                                            Danh sách đen
+                                                        </div>
+                                                        <div class="arrow-icon flex-0 icon-16 ">
+                                                            <img src="./images/svg/arrow-down-w.svg" alt="">
+                                                        </div>
+                                                    </div>
+                                                    <!-- end heading -->
+
+                                                    <!-- dropwdown -->
+                                                    <div class="sub-menu-mb__dropdown fs-14 fw-600 text-gray-21">
+                                                        <a href="#" class="link d-3xl-flex flex-1">Phật đản</a>
+                                                        <a href="#" class="link d-3xl-flex flex-1">Phật thành đạo</a>
+                                                        <a href="#" class="link d-3xl-flex flex-1">Công hạnh Đức Phật</a>
+                                                    </div>
+                                                    <!-- end dropwdown -->
+                                                </li>
+                                                <!-- end item -->
+                                                <!-- item -->
+                                                <li class="sub-menu-mb__item js__subMenuMbItem">
+                                                    <!-- heading -->
+                                                    <div class="sub-menu-mb__heading d-3xl-flex items-center justify-between js__showSubMenuMbItem">
+                                                        <div class="link flex-1 fs-16 fw-600">
+                                                            Cơ sở pháp lý
+                                                        </div>
+                                                    </div>
+                                                    <!-- end heading -->
+                                                </li>
+                                                <!-- end item -->
+                                                <!-- item -->
+                                                <li class="sub-menu-mb__item js__subMenuMbItem">
+                                                    <!-- heading -->
+                                                    <div class="sub-menu-mb__heading d-3xl-flex items-center justify-between js__showSubMenuMbItem">
+                                                        <div class="link flex-1 fs-16 fw-600">
+                                                            Hướng dẫn
+                                                        </div>
+                                                    </div>
+                                                    <!-- end heading -->
+                                                </li>
+                                                <!-- end item -->
+                                                <!-- item -->
+                                                <li class="sub-menu-mb__item js__subMenuMbItem">
+                                                    <!-- heading -->
+                                                    <div class="sub-menu-mb__heading d-3xl-flex items-center justify-between js__showSubMenuMbItem">
+                                                        <div class="link flex-1 fs-16 fw-600">
+                                                            Tin tức
+                                                        </div>
+                                                    </div>
+                                                    <!-- end heading -->
+                                                </li>
+                                                <!-- end item -->
+                                                <!-- item -->
+                                                <li class="sub-menu-mb__item js__subMenuMbItem">
+                                                    <!-- heading -->
+                                                    <div class="sub-menu-mb__heading d-3xl-flex items-center justify-between js__showSubMenuMbItem">
+                                                        <div class="link flex-1 fs-16 fw-600">
+                                                            Về trang web
+                                                        </div>
+                                                    </div>
+                                                    <!-- end heading -->
+                                                </li>
+                                                <!-- end item -->
+                                                <!-- item -->
+                                                <li class="sub-menu-mb__item js__subMenuMbItem">
+                                                    <!-- heading -->
+                                                    <div class="sub-menu-mb__heading d-3xl-flex items-center justify-between js__showSubMenuMbItem">
+                                                        <div class="link flex-1 fs-16 fw-600">
+                                                            Báo cáo
+                                                        </div>
+                                                    </div>
+                                                    <!-- end heading -->
+                                                </li>
+                                                <!-- end item -->
+                                                
+                                                
+                                            </ul>                                                                       
+                                        </div>
+                                    </div>
+                                </div>
+
+                                
+                            </div>
+                            <!-- end right -->
+                        </div>
+                    </div>
+                    <!-- end top -->
+                    
+                </div>
+            </div>
+            <!-- end mb -->
+
+        </header>
+        <!-- end header -->
+        <!-- main -->
+        <main id="main" class="main">
+            <section class="section-primary relative w-wrapper z-20 over-hidden bg-gray-f1">
+                <div class="section-primary__container w-1140 py-40">
+                    <div class="section-primary__bg">
+                        <span class="text font-noto-serif">Hoàng Sa</span>
+                    </div>
+                    <div class="text-one text-center tracking-3 text-gray-66 w-900">
+                        <span>GIÁM SÁT CHỦ QUYỀN · BẢO VỆ LÃNH THỔ · SỨC MẠNH CỘNG ĐỒNG</span>
+                    </div>
+                    <div class="text-two py-40 w-900">
+                        <h1 class="text-center fs-40 fs-md-32 fs-sm-22 font-noto-serif fw-600 text-gray-ab">
+                            <span class="d-3xl-block">Giám sát thương hiệu sử dụng</span>
+                            <span class="d-3xl-block"><span class="text-italic text-yellow-a5">"đường lưỡi bò"</span> phi pháp</span>
+                            <span class="d-3xl-block">tại Việt Nam</span>
+                        </h1>
+                    </div>
+                    <div class="text-three text-center text-gray-ab fs-24 fs-md-20 fs-sm-16 w-900">
+                        <p>Công bố và theo dõi các sản phẩm, thương hiệu nước ngoài kinh doanh tại Việt
+                        Nam có sử dụng bản đồ xâm phạm chủ quyền — bị Toà Trọng tài Quốc tế bác bỏ
+                        năm 2016.</p>
+                    </div>
+
+                    <div class="py-40 d-3xl-flex d-md-block flex-wrap items-center justify-center gap-20">
+                        <div class="article w-35 w-md-full my-20">
+                            <h2 class="article-nummber text-yellow-a5 fw-bold text-center fs-60 fs-md-40 font-noto-serif"><span>1</span></h2>
+                            <div class="article-title text-gray-ab text-uppercase mt-10 text-center fs-24 fs-md-20">
+                                <span>Thương hiệu đã xác nhận</span>
+                            </div>
+                        </div>
+                        <div class="article w-35 w-md-full my-20">
+                            <h2 class="article-nummber text-yellow-a5 fw-bold text-center fs-60 fs-md-40 font-noto-serif"><span>2016</span></h2>
+                            <div class="article-title text-gray-ab text-uppercase mt-10 text-center fs-24 fs-md-20">
+                                <span>PCA BÁC BỎ LƯỠI BÒ</span>
+                            </div>
+                        </div>
+                        <div class="article w-35 w-md-full my-20">
+                            <h2 class="article-nummber text-yellow-a5 fw-bold text-center fs-60 fs-md-40 font-noto-serif"><span>100%</span></h2>
+                            <div class="article-title text-gray-ab text-uppercase mt-10 text-center fs-24 fs-md-20">
+                                <span>DỮ LIỆU CÓ BẰNG CHỨNG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-3xl-flex items-center justify-center flex-wrap gap-20 py-30">
+                        <a href="#" class="d-3xl-flex items-center gap-10 px-30 px-md-20 py-4 text-blue-00">
+                            <span class="text fw-bold">Xem danh sách đen</span>
+                            <div class="icon-20 d-3xl-flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M23.12,9.91,19.25,6a1,1,0,0,0-1.42,0h0a1,1,0,0,0,0,1.41L21.39,11H1a1,1,0,0,0-1,1H0a1,1,0,0,0,1,1H21.45l-3.62,3.61a1,1,0,0,0,0,1.42h0a1,1,0,0,0,1.42,0l3.87-3.88A3,3,0,0,0,23.12,9.91Z" fill="currentColor"/></svg>
+                            </div>
+                        </a>
+                        <a href="#" class="d-3xl-flex items-center gap-10 px-30 px-md-20 py-4 text-gray-ab">
+                            <div class="icon-20 d-3xl-flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 24 24" width="512" height="512"><path d="M23.903,0H3C1.346,0,0,1.346,0,3V24H2V15H23.903l-5.651-7.5L23.903,0Z" fill="currentColor"></path></svg>
+                            </div>
+                            <span class="text fw-bold">Báo cáo vi phạm</span>
+                        </a>
+                        <a href="#" class="d-3xl-flex items-center gap-10 px-30 px-md-20 py-4 text-gray-ab">
+                            <span class="text fw-bold">Cơ sở pháp lý</span>
+                        </a>
+                        
+                    </div>
+
+                    <div class="d-3xl-flex items-center justify-center flex-wrap gap-20 py-30">
+                        <a href="#" class="d-3xl-flex items-center gap-10 px-30 px-md-20 py-4 text-gray-ab text-uppercase">
+                            <div class="icon-20 d-3xl-flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 24 24" width="512" height="512"><path d="m12.939,23.371c-.345.839-1.533.839-1.878,0l-2.89-7.542L.629,12.939c-.839-.345-.839-1.533,0-1.878l7.542-2.89L11.061.629c.345-.839,1.533-.839,1.878,0l2.89,7.542,7.542,2.89c.839.345.839,1.533,0,1.878l-7.542,2.89-2.89,7.542ZM4.778,7.405l1.861-.766.77-1.871-3.922-2.602c-.866-.572-1.894.455-1.322,1.322l2.612,3.917Zm12.583-.766l1.861.766,2.612-3.917c.572-.866-.456-1.894-1.322-1.322l-3.922,2.602.77,1.871Zm1.867,9.954l-1.867.769-.766,1.861,3.918,2.6c.866.572,1.894-.455,1.322-1.322l-2.606-3.907Zm-12.59.769l-1.867-.769-2.606,3.907c-.572.866.456,1.894,1.322,1.322l3.918-2.6-.766-1.861Z" fill="currentColor"/></svg>
+                            </div>
+                            <span class="text fw-bold">Hoàng sa là của Việt Nam</span>
+                        </a>
+                        <a href="#" class="d-3xl-flex items-center gap-10 px-30 px-md-20 py-4 text-gray-ab text-uppercase">
+                            <div class="icon-20 d-3xl-flex items-center justify-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 24 24" width="512" height="512"><path d="m12.939,23.371c-.345.839-1.533.839-1.878,0l-2.89-7.542L.629,12.939c-.839-.345-.839-1.533,0-1.878l7.542-2.89L11.061.629c.345-.839,1.533-.839,1.878,0l2.89,7.542,7.542,2.89c.839.345.839,1.533,0,1.878l-7.542,2.89-2.89,7.542ZM4.778,7.405l1.861-.766.77-1.871-3.922-2.602c-.866-.572-1.894.455-1.322,1.322l2.612,3.917Zm12.583-.766l1.861.766,2.612-3.917c.572-.866-.456-1.894-1.322-1.322l-3.922,2.602.77,1.871Zm1.867,9.954l-1.867.769-.766,1.861,3.918,2.6c.866.572,1.894-.455,1.322-1.322l-2.606-3.907Zm-12.59.769l-1.867-.769-2.606,3.907c-.572.866.456,1.894,1.322,1.322l3.918-2.6-.766-1.861Z" fill="currentColor"/></svg>
+                            </div>
+                            <span class="text fw-bold">Bản đồ lưỡi bò phi pháp theo phán quyết của PCA</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- end primary -->
+
+            <!-- secondary -->
+            <section class="section-secondary relative z-20 over-hidden w-wrapper bg-white">
+                <div class="section-secondary__container w-1140 w-md-500 relative over-hidden py-30">
+                    <!-- heading -->
+                    <div class="heading-primary pb-10 mb-20 border-b3-red-e5 d-3xl-flex d-md-block items-center justify-between gap-20">
+                        <h2 class="heading-primary__title text-blue-00 fs-30 fs-md-24 flex-1 font-noto-serif fw-bold"><span>Danh sách thương hiệu vi phạm</span></h2>
+                        <a href="#" class="d-3xl-flex items-center flex-0 text-red-e5 fw-bold mt-md-10">
+                            <span>Xem tất cả</span>
+                            <div class="flex-0 icon-16 ml-8">
+                                <img src="./images/svg/arrow-next-red.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+                    <!-- end heading -->
+
+                    <!-- content -->
+                    <div class="section-secondary__content mt-30">
+                        <div class="my-20">
+                            <span class="text-red-e5 tracking-2">CẬP NHẬT LIÊN TỤC · THÁNG 5/2026</span>
+                        </div>
+                        <!-- table -->
+                        <div class="section-secondary__table mt-40">
+                            <table>
+                                <tr>
+                                    <th>Thương hiệu</th>
+                                    <th>Ngày vi phạm</th>
+                                    <th>Ngày phát hiện</th>
+                                    <th>Trạng thái</th>
+                                    <th>Bằng chứng</th>
+                                </tr>
+                                
+                                <tr>
+                                    <td><strong>Chagee (霸王茶姬)</strong>Trung Quốc ·Trà sữa ·TP.HCM</td>
+                                    <td>Bản đồ lưỡi bò trong ứng dụng đặt hàng</td>
+                                    <td>Tháng 3/2025</td>
+                                    <td>
+                                        <div class="status danger">
+                                            ĐÃ XÁC NHẬN
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <a href="#" class="">
+                                            <span>Xem bằng chứng</span>
+                                            &#8594;
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>— Đang điều tra —</strong>Báo cáo từ cộng đồng</td>
+                                    <td>Đang xác minh</td>
+                                    <td>-</td>
+                                    <td>
+                                        <div class="status warring">
+                                            Đang điều tra
+                                        </div>
+                                    </td>
+                                    <td>
+                                        -
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                        <!-- end table -->
+
+                        <!-- blockcode -->
+                        <div class="blockcode mt-40">
+                            <h3 class="blockcode-title text-blue-00 fw-600 fs-20"><span>Bạn phát hiện thương hiệu nào sử dụng bản đồ lưỡi bò?</span></h3>
+                            <div class="blockcode-des fs-18 text-gray-66 mt-15">
+                                <p>Gửi bằng chứng — chúng tôi xác minh và đưa vào danh sách trong vòng 48 giờ</p>
+                            </div>
+                            <div class="mt-15">
+                                <a href="#" class="fs-18 d-3xl-flex items-center gap-10 px-30 px-md-20 py-4 text-gray-ab">
+                                    <span class="text fw-bold">Báo cáo ngay</span>
+                                    <div class="icon-20 d-3xl-flex items-center justify-center">
+                                        <svg xmlns="http://www.w3.org/2000/svg" id="Outline" viewBox="0 0 24 24" width="512" height="512"><path d="M23.12,9.91,19.25,6a1,1,0,0,0-1.42,0h0a1,1,0,0,0,0,1.41L21.39,11H1a1,1,0,0,0-1,1H0a1,1,0,0,0,1,1H21.45l-3.62,3.61a1,1,0,0,0,0,1.42h0a1,1,0,0,0,1.42,0l3.87-3.88A3,3,0,0,0,23.12,9.91Z" fill="currentColor"></path></svg>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- end blockcode -->
+                    </div>
+                    <!-- end content -->
+
+
+                </div>
+            </section>
+            <!-- end secondary -->
+
+            <!-- tertiary -->
+            <section class="section-tertiary relative z-20 over-hidden w-wrapper">
+                <div class="section-tertiary__container w-1140 w-md-500 relative over-hidden py-30">
+                    <!-- heading -->
+                    <div class="heading-primary pb-10 mb-20 border-b3-red-e5 d-3xl-flex d-md-block items-center justify-between gap-20">
+                        <h2 class="heading-primary__title text-blue-00 fs-30 fs-md-24 flex-1 font-noto-serif fw-bold"><span>Cơ sở pháp lý</span></h2>
+                        <div class="">
+                            <p>Tại sao đường lưỡi bò là phi pháp?</p>
+                        </div>
+                    </div>
+                    <!-- end heading -->
+
+                    <!-- content -->
+                    <div class="section-tertiary__content mt-30">
+                        <h2 class="text-150px text-center my-40 text-gray-ab font-noto-serif"><span>2016</span></h2>
+                        <div class="text-two">
+                            <h3 class="text-two__title fs-32 font-noto-serif text-gray-ab fw-bold"><span>Phán quyết Toà Trọng tài Thường trực (PCA) — The Hague, 12/7/2016</span></h3>
+                            <div class="text-two__des mt-30 text-gray-ab fs-24 fs-md-20 fs-sm-16">
+                                <p>Toà Trọng tài Thường trực bác bỏ hoàn toàn yêu sách của Trung Quốc dựa trên
+                                "đường lưỡi bò" ở Biển Đông. Toà kết luận yêu sách này không có cơ sở pháp lý
+                                theo UNCLOS — Công ước Liên Hợp Quốc về Luật Biển. Đây là phán quyết ràng
+                                buộc pháp lý, Trung Quốc không có quyền từ chối thi hành. Mọi sản phẩm, bản
+                                đồ, ứng dụng sử dụng "đường lưỡi bò" trên lãnh thổ Việt Nam đều vi phạm pháp
+                                luật.</p>
+                            </div>
+                        </div>
+                        <div class="mt-40 d-3xl-grid col-2 gap-30 d-md-block">
+                            <!-- article -->
+                            <div class="article mb-md-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>CĂN CỨ 01 · QUỐC TẾ</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <span>UNCLOS 1982 – Công ước Quốc tế về Luật Biển</span>
+                                </h3>
+                                <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                    <p>Việt Nam và Trung Quốc đều ký kết.
+                                    UNCLOS quy định vùng đặc quyền kinh
+                                    tế 200 hải lý — "đường lưỡi bò" vi phạm
+                                    trực tiếp quy định này.</p>
+                                </div>
+                                <div class="article-btn mt-20">
+                                    <a href="#" class="btn text-uppercase fw-500">Quốc tế</a>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article mb-md-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>CĂN CỨ 02 · Việt Nam</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <span>Luật Biển VIệt Nam 2012</span>
+                                </h3>
+                                <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                    <p>Khẳng định chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và Trường Sa. Mọi hành vi phủ nhận đều vi phạm pháp luật Việt Nam.</p>
+                                </div>
+                                <div class="article-btn mt-20">
+                                    <a href="#" class="btn text-uppercase fw-500">Việt Nam</a>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article mb-md-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>CĂN CỨ 03 · Hành chính</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <span>Nghị định 38/2021 & 15/2020</span>
+                                </h3>
+                                <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                    <p>Xử phạt vi phạm hành chính trong lĩnh
+                                    vực văn hoá, quảng cáo và CNTT — bao
+                                    gồm ứng dụng hiển thị bản đồ xâm
+                                    phạm chủ quyền.</p>
+                                </div>
+                                <div class="article-btn mt-20">
+                                    <a href="#" class="btn text-uppercase fw-500">Nghị định</a>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                        </div>
+                    </div>
+                    <!-- end content -->
+                </div>
+            </section>
+            <!-- end tertiary -->
+
+            <!-- quaternary -->
+            <section class="section-quaternary relative z-20 over-hidden w-wrapper">
+                <div class="section-quaternary__container w-1140 w-md-500 relative over-hidden py-30">
+                    <!-- heading -->
+                    <div class="heading-primary pb-10 mb-20 border-b3-red-e5 d-3xl-flex d-md-block items-center justify-between gap-20">
+                        <h2 class="heading-primary__title text-blue-00 fs-30 fs-md-24 flex-1 font-noto-serif fw-bold"><span>Hướng dẫn phát hiện và báo cáo</span></h2>
+                        <div class="">
+                            <p>Bất kỳ ai cũng có thể trở thành người giám sát</p>
+                        </div>
+                    </div>
+                    <!-- end heading -->
+
+                    <!-- content -->
+                    <div class="section-quaternary__content mt-30">
+                        <!-- list -->
+                        <div class="article-list d-3xl-grid col-2 gap-40 d-md-block p-30">
+                            <!-- article -->
+                            <div class="article my-30">
+                                <!-- img -->
+                                <div class="article-img">
+                                    <img src="./images/svg/search-ab.svg" alt="">
+                                </div>
+                                <!-- end img -->
+
+                                <!-- content -->
+                                <div class="article-content mt-20">
+                                    <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>Bước 01</span></h4>
+                                    <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                        <span>Phát hiện</span>
+                                    </h3>
+                                    <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                        <p>Kiểm tra ứng dụng, website, bao bì sản
+                                            phẩm của thương hiệu nước ngoài. Tìm
+                                            bản đồ Biển Đông có 9 đường nét đứt bao
+                                            quanh phần lớn diện tích.</p>
+                                    </div>
+                                </div>
+                                <!-- end content -->
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article my-30">
+                                <!-- img -->
+                                <div class="article-img">
+                                    <img src="./images/svg/camera-ab.svg" alt="">
+                                </div>
+                                <!-- end img -->
+
+                                <!-- content -->
+                                <div class="article-content mt-20">
+                                    <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>Bước 02</span></h4>
+                                    <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                        <span>Chụp bằng chứng</span>
+                                    </h3>
+                                    <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                        <p>Chụp màn hình rõ nét, ghi rõ: tên ứng
+                                        dụng, phiên bản, ngày chụp, vị trí hiển thị
+                                        bản đồ. Bằng chứng càng chi tiết, xác
+                                        minh càng nhanh.</p>
+                                    </div>
+                                </div>
+                                <!-- end content -->
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article my-30">
+                                <!-- img -->
+                                <div class="article-img">
+                                    <img src="./images/svg/payroll.svg" alt="">
+                                </div>
+                                <!-- end img -->
+
+                                <!-- content -->
+                                <div class="article-content mt-20">
+                                    <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>Bước 03</span></h4>
+                                    <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                        <span>Gửi báo cáo</span>
+                                    </h3>
+                                    <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                        <p>Điền form bên dưới hoặc gửi email đính
+                                        kèm bằng chứng. Chúng tôi cam kết phản
+                                        hồi trong vòng 48 giờ sau khi nhận được
+                                        báo cáo.</p>
+                                    </div>
+                                </div>
+                                <!-- end content -->
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article my-30">
+                                <!-- img -->
+                                <div class="article-img">
+                                    <img src="./images/svg/share-alt-square.svg" alt="">
+                                </div>
+                                <!-- end img -->
+
+                                <!-- content -->
+                                <div class="article-content mt-20">
+                                    <h4 class="article-heading fs-18 text-red-e5 tracking-2 text-uppercase"><span>Bước 04</span></h4>
+                                    <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                        <span>Chia sẻ</span>
+                                    </h3>
+                                    <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                        <p>Sau khi xác minh, chia sẻ lên mạng xã hội
+                                        với <strong>#BanDoLuoiBo</strong> và
+                                        <strong>#HoangSaVietNam</strong> để cộng đồng cùng
+                                        biết và hành động.</p>
+                                    </div>
+                                </div>
+                                <!-- end content -->
+                            </div>
+                            <!-- end article -->
+                        </div>
+                        <!-- end list -->
+
+                        <!-- form -->
+                        <div class="section-quaternary__form py-40">
+                            <h3 class="heading-primary__title text-gray-ab fs-30 fs-md-24 flex-1 font-noto-serif fw-bold"><span>Gửi báo cáo vi phạm</span></h3>
+                            <div class="text-two__des mt-30 text-gray-ab fs-20 fs-sm-16">
+                                <p>Mọi báo cáo được xem xét và xác minh cẩn thận trước khi công bố. Thông tin của bạn dược bảo mật nếu yêu cầu.</p>
+                            </div>
+                            <ul class="tags d-3xl-flex flex-wrap items-center gap-20 my-30">
+                                <li class="tag-item"><a href="#" class="tag-link">#BanDoLuoiBo</a></li>
+                                <li class="tag-item"><a href="#" class="tag-link">#HoangSaVietNam</a></li>
+                                <li class="tag-item"><a href="#" class="tag-link">#TruongSaVietNam</a></li>
+                            </ul>
+                            <div>
+                                <form action="">
+                                    <!-- group -->
+                                    <div class="report-group mb-30">
+                                        <div class="group-wrapper">
+                                            <label for="brand" class="group-label">Tên thương hiệu vi phạm <span>*</span></label>                                   
+                                            <input type="text" id="brand" name="brand" class="group-input" placeholder="Vd: Chagee, XYZ Brand...">
+                                        </div>
+                                        <p class="group-error fs-12 text-red-dc mt-4">Vui lòng nhập thông tin</p>
+                                    </div>
+                                    <!-- end group -->
+                              
+                                    <!-- group -->
+                                    <div class="report-group mb-30">
+                                        <div class="group-wrapper">
+                                            <label for="typeError" class="group-label">Loại vi phạm<span>*</span></label>
+                                            <select name="typeError" id="typeError">
+                                                <option value="0">Chọn loại vi phạm</option>
+                                                <option value="1">Vi phạm 1</option>
+                                                <option value="2">Vi phạm 2</option>
+                                                <option value="3">Vi phạm 3</option>
+                                            </select>
+                                        </div>
+                                        <p class="group-error fs-12 text-red-dc mt-4">Vui lòng chọn loại vi phạm</p>
+                                    </div>
+                                    <!-- end group -->
+                                    <!-- group -->
+                                    <div class="report-group mb-30">
+                                        <div class="group-wrapper">
+                                            <label for="description" class="group-label">Mô tả vi phạm<span>*</span></label>
+                                            <textarea name="description" id="description" cols="30" rows="10" placeholder="Mô tả chi tiết nơi xuất hiện bản đồ..."></textarea>
+                                        </div>
+                                        <p class="group-error fs-12 text-red-dc mt-4">Vui lòng mô tả vi phạm</p>
+                                    </div>
+                                    <!-- end group -->
+                                    <!-- group -->
+                                    <div class="report-group mb-30">
+                                        <div class="group-wrapper">
+                                            <label for="link" class="group-label">Link bằng chứng (nếu có)</label>                                   
+                                            <input type="text" id="link" name="link" class="group-input" placeholder="https://...">
+                                        </div>
+                                    </div>
+                                    <!-- end group -->
+                                    <!-- group -->
+                                    <div class="report-group mb-30">
+                                        <div class="group-wrapper">
+                                            <label for="email" class="group-label">Email liên hệ (Không bắt buộc)</label>                                   
+                                            <input type="email" id="email" name="email" class="group-input" placeholder="email@example.com">
+                                        </div>
+                                    </div>
+                                    <!-- end group -->
+
+                                    <div class="d-3xl-flex items-center justify-center">
+                                        <button type="submit" class="group-button text-gray-ab fs-20 d-3xl-flex items-center justify-center mt-24 fw-bold text-center">
+                                            <div class="icon-16 icon flex-0 mr-4">
+                                                <img src="./images/svg/flag-ab.svg" alt="">
+                                            </div>
+                                            <span>Gửi báo cáo</span>
+                                            <div class="icon-16 icon flex-0 ml-4">
+                                                <img src="./images/svg/arrow-right.svg" alt="">
+                                            </div>
+                                        </button>
+                                    </div>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!-- end form -->
+                    </div>
+                    <!-- end content -->
+                </div>
+            </section>
+            <!-- end quaternary -->
+
+            <!-- quinary -->
+            <section class="section-quinary relative z-20 over-hidden w-wrapper">
+                <div class="section-quinary__container w-1140 w-md-500 relative over-hidden py-30">
+                    <!-- heading -->
+                    <div class="heading-primary pb-10 mb-20 border-b3-red-e5 d-3xl-flex d-md-block items-center justify-between gap-20">
+                        <div class="d-3xl-flex d-md-block items-center flex-1 gap-20">
+                            <h2 class="heading-primary__title text-blue-00 fs-30 fs-md-24 font-noto-serif fw-bold"><span>Tin tức cập nhật</span></h2>
+                            <div class="">
+                                <p>Diễn biến mới nhất về chủ quyền Biển Đông</p>
+                            </div>
+                        </div>
+                        <a href="#" class="d-3xl-flex items-center flex-0 text-red-e5 fw-bold mt-md-10">
+                            <span>Xem tất cả</span>
+                            <div class="flex-0 icon-16 ml-8">
+                                <img src="./images/svg/arrow-next-red.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+                    <!-- end heading -->
+
+                    <!-- content -->
+                    <div class="section-quinary__content mt-40">
+
+                        <!-- article large -->
+                        <div class="article-large border-dd p-24">
+                            <div class="text-gray-ab fs-18 fw-bold text-uppercase my-20">
+                                 <span>Đã xác nhận</span>
+                            </div>
+                            <h2 class="text-150px text-center my-40 text-gray-ab font-noto-serif text-uppercase"><span>Chagee</span></h2>
+                            <div></div>
+                            <div>
+                                <h4 class="article-heading fs-18 text-gray-ab tracking-2 text-uppercase"><span>THÁNG 3, 2025 · CHAGEE VIETNAM</span></h4>
+                                <h3 class="article-title fs-32 fs-md-24 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <a href="#">Chagee – Thương hiệu trà sữa Trung Quốc hiển thị bản
+                                    đồ "đường lưỡi bò" trong ứng dụng khi vào thị trường
+                                    Việt Nam</a>
+                                </h3>
+                                <div class="article-des fs-20 fs-md-16 text-gray-66 mt-20">
+                                    <p>Ứng dụng đặt hàng của Chagee (霸王茶姬) được phát hiện hiển thị bản đồ Biển Đông
+                                    có "đường lưỡi bò" phi pháp. Sau khi bị cộng đồng mạng phát hiện và lên án, Chagee
+                                    tháo biển hiệu cửa hàng tại Q.1, TP.HCM và khóa toàn bộ kênh mạng xã hội mà không
+                                    có lời giải thích hay xin lỗi công khai...</p>
+                                </div>
+                                <div class="article-btn mt-20">
+                                    <a href="#" class="d-3xl-flex items-center flex-0 text-red-e5 fw-bold mt-md-10">
+                                        <span>Đọc toàn bài</span>
+                                        <div class="flex-0 icon-16 ml-8">
+                                            <img src="./images/svg/arrow-next-red.svg" alt="">
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end article large -->
+
+                        <!-- article smalls -->
+                        <div class="article-smalls p-24 border-dd mt-40 last-article">
+                            <!-- article -->
+                            <div class="article border-b-dd py-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-1 fw-bold text-uppercase"><span>Pháp lý</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <a href="#">Bộ TT&TT yêu cầu rà soát ứng dụng nước ngoài có bản đồ vi phạm chủ quyền</a>
+                                </h3>
+                                <div class="article-des fs-20 tracking-1 fs-md-16 text-gray-66 mt-20">
+                                    <p>Cập nhật liên tục</p>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article border-b-dd py-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-1 fw-bold text-uppercase"><span>Quốc tế</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <a href="#">Bê bối xổ số "Tear & Win" và làn sóng #BoycottChagee tại Malaysia</a>
+                                </h3>
+                                <div class="article-des fs-20 tracking-1 fs-md-16 text-gray-66 mt-20">
+                                    <p>Tháng 11, 2024</p>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article border-b-dd py-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-1 fw-bold text-uppercase"><span>ASEAN</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <a href="#">ASEAN tái khẳng định giá trị pháp lý của Phán quyết PCA 2016 về Biển Đông</a>
+                                </h3>
+                                <div class="article-des fs-20 tracking-1 fs-md-16 text-gray-66 mt-20">
+                                    <p>Theo dõi cập nhật</p>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                            <!-- article -->
+                            <div class="article border-b-dd py-20">
+                                <h4 class="article-heading fs-18 text-red-e5 tracking-1 fw-bold text-uppercase"><span>HƯỚNG DẪN</span></h4>
+                                <h3 class="article-title fs-24 fs-md-20 text-blue-00 fw-bold mt-20 font-noto-serif">
+                                    <a href="#">Cách nhận biết bản đồ "đường lưỡi bò" trên sản phẩm và ứng dụng di động</a>
+                                </h3>
+                                <div class="article-des fs-20 tracking-1 fs-md-16 text-gray-66 mt-20">
+                                    <p>Tài liệu thường trực</p>
+                                </div>
+                            </div>
+                            <!-- end article -->
+                        </div>
+                        <!-- end article smalls -->
+
+                        <!-- form -->
+                        <div class="section-quaternary__form py-40">
+                            <h3 class="heading-primary__title text-gray-ab fs-30 fs-md-24 flex-1 font-noto-serif fw-bold"><span>Nhận thông báo khi phát hiện vi phạm mới</span></h3>
+                            <div class="text-two__des mt-30 text-gray-ab fs-20 fs-sm-16">
+                                <p>Chúng tôi gửi email ngay khi xác nhận thương hiệu vi phạm — không spam, không quảng cáo.</p>
+                            </div>
+                         
+                            <div class="mt-30">
+                                <form action="">
+                                    
+                                    <!-- group -->
+                                    <div class="report-group mb-30">
+                                        <div class="group-wrapper">
+                                            <label for="email-2" class="group-label">Email liên hệ (Không bắt buộc)</label>                                   
+                                            <input type="email" id="email-2" name="email-2" class="group-input" placeholder="email@example.com">
+                                        </div>
+                                    </div>
+                                    <!-- end group -->
+
+                                    <div class="d-3xl-flex items-center justify-center">
+                                        <button type="submit" class="group-button text-gray-ab fs-20 d-3xl-flex items-center justify-center mt-24 fw-bold text-center">
+                                            <span>Đăng ký</span>
+                                            <div class="icon-16 icon flex-0 ml-4">
+                                                <img src="./images/svg/arrow-right.svg" alt="">
+                                            </div>
+                                        </button>
+                                    </div>
+
+                                </form>
+                            </div>
+                        </div>
+                        <!-- end form -->
+
+
+                    </div>
+                    <!-- end content -->
+                </div>
+            </section>
+            <!-- end quinary -->
+           
+
+        </main>
+        <!-- end main -->
+        <!-- footer -->
+        <footer id="footer" class="footer bg-brown-5f">
+            <!-- footer primary -->
+            <section class="footer-primary relative z-20 over-hidden w-wrapper">
+                <div class="footer-primary__container w-1140 relative over-hidden py-30">
+                    <!-- blockcode secondary-->
+                    <div class="blockcode-secondary fs-18 text-gray-ab">
+                        <p class=""><img src="./images/svg/triangle-warning.svg" alt="" class="d-3xl-inline"> Tuyên bố miễn trách: Trang web này không thuộc về, không liên kết với, và không được tài trợ bởi
+                        Chagee hay bất kỳ thương hiệu nào được đề cập. Mọi thông tin được công bố dựa trên bằng chứng xác
+                        minh, nhằm mục đích bảo vệ chủ quyền lãnh thổ Việt Nam và quyền lợi người tiêu dùng.</p>
+                    </div>
+                    <!-- end blockcode secondary-->
+                    <!-- content -->
+                    <div class="footer-primary__content mt-30 d-3xl-grid d-md-block col-2 gap-40">
+                        <!-- col -->
+                        <div class="footer-primary__col mb-30">
+                            <!-- logo -->
+                            <a href="#" class="logo">
+                                <img src="./images/logo.png" alt="">
+                            </a>
+                            <!-- end logo -->
+
+                            <div class="mt-30 text-italic fs-20 text-gray-ab font-noto-serif">
+                                <p>"Không nói chuyện trà —</p>
+                                <p>nói chuyện Hoàng Sa của Việt Nam"</p>
+                            </div>
+                            <div class="mt-30 text-gray-ab fs-18">
+                                <p>Nền tảng giám sát độc lập, công bố thương hiệu
+                                nước ngoài sử dụng bản đồ "đường lưỡi bò" phi
+                                pháp tại Việt Nam. Vận hành cá nhân, phi lợi
+                                nhuận.</p>
+                            </div>
+                        </div>
+                        <!-- end col -->
+                        <!-- col -->
+                        <div class="footer-primary__col mb-30">
+                            <h3 class="fs-20 text-gray-66 fw-bold text-uppercase tracking-2"><span>Nội dung</span></h3>
+                            <ul class="fs-20 text-gray-ab mt-20">
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Danh sách đen</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Cơ sở pháp lý</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Hướng dẫn</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Tin tức</a></li>
+                            </ul>
+                        </div>
+                        <!-- end col -->
+                        <!-- col -->
+                        <div class="footer-primary__col mb-30">
+                            <h3 class="fs-20 text-gray-66 fw-bold text-uppercase tracking-2"><span>Pháp lý</span></h3>
+                            <ul class="fs-20 text-gray-ab mt-20">
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Về trang web</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Chính sách bảo mật</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Điều khoản</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Liên hệ</a></li>
+                            </ul>
+                        </div>
+                        <!-- end col -->
+                        <!-- col -->
+                        <div class="footer-primary__col mb-30">
+                            <h3 class="fs-20 text-gray-66 fw-bold text-uppercase tracking-2"><span>Kết nối</span></h3>
+                            <ul class="fs-20 text-gray-ab mt-20">
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Facebook</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">X/Twitter</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Zalo</a></li>
+                                <li><a href="#" class="d-3xl-flex items-center py-8">Email báo cáo</a></li>
+                            </ul>
+                        </div>
+                        <!-- end col -->
+                    </div>
+                    <!-- end content -->
+
+                    <div class="text-center fs-14 text-gray-ab tracking-2 font-mono mt-30">
+                        <p>© 2025–2026 CHAGEEVIETNAM.NET · VẬN HÀNH CÁ NHÂN · PHI LỢI NHUẬN · 16°30′N 111°30′E · PARACEL ISLANDS</p>
+                    </div>
+                </div>
+            </section>
+            <!-- end footer primary -->
+
+        </footer>
+        <!-- end footer -->
+        <!-- <script src="./lib/swiper/swiper-bundle.min.js"></script> -->
+        <script src="./js/main.js"></script>
+    </body>
+</html>
